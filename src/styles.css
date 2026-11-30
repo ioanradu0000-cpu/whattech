@@ -220,7 +220,7 @@ button:not(:disabled):active,a:active{transform:translateY(1px) scale(.985)}
 /* Pre-launch polish: clearer focus, resilient tool layouts, and a footer-native logo. */
 :where(a,button,input,select,textarea):focus-visible{outline:3px solid #ff4b0b55;outline-offset:3px}
 .footerBrand{width:156px;height:auto;padding:0;background:transparent;overflow:visible}
-.footerBrand img{width:145px;filter:brightness(0) invert(1)}
+.footerBrand img{width:145px;filter:none}
 .footerInner>p{max-width:310px;line-height:1.6;margin:0}
 .connectionDiagram{min-width:0;display:grid;grid-template-columns:minmax(70px,1fr) auto minmax(120px,1.35fr) auto minmax(70px,1fr)}
 .connectionDiagram span{min-width:0;overflow-wrap:anywhere;text-align:center}
@@ -298,3 +298,10 @@ html[data-theme=dark] .catalogRequest{background:var(--blue-soft)}html[data-them
   .recommendationActions{min-width:0;justify-items:start}.recommendationActions>b{font-size:21px}.recommendationList article{gap:14px}.affiliateLink{width:100%;justify-content:center}.purchaseRequirement .affiliateLink,.affiliateRequirements .affiliateLink{width:100%}.footerBottom span:nth-child(2){text-align:left}
 }
 .smoothCutCta{background:#fff;color:#111218}.smoothCutCta:hover{background:#dedaff}
+
+/* Keep comparison content intrinsic-width safe, rather than hiding overflow. */
+.siteFooter .footerBrand{align-self:start;height:auto;min-height:62px;padding:7px;background:#fff;overflow:hidden}.siteFooter .footerBrand img{display:block;filter:none;width:142px;max-width:100%;height:auto}
+.compareResult,.compareNames>div,.compareNames h2,.compareWinner>div,.whoBuys>div,.specRows>div>*{min-width:0;overflow-wrap:anywhere}
+.compareNames{grid-template-columns:minmax(0,1fr) auto minmax(0,1fr)}.compareNames .deviceMark,.compareWinner>svg{flex-shrink:0}
+.comparisonCategories{border:1px solid var(--line);background:var(--surface)}.comparisonCategory{padding:18px;border-bottom:1px solid var(--line)}.comparisonCategory:last-child{border-bottom:0}.comparisonCategory>header{display:flex;justify-content:space-between;align-items:start;gap:12px;margin-bottom:16px}.comparisonCategory h4{margin:0;font-size:17px}.categoryWinner{display:flex;align-items:center;gap:5px;color:var(--green);font-size:12px;text-align:right}.categoryWinner svg{width:17px;height:17px;flex:none}.comparisonScore{display:grid;grid-template-columns:minmax(130px,1fr) minmax(0,2fr) 62px;gap:12px;align-items:center;margin-top:12px}.comparisonScoreLabel{font-size:12px;overflow-wrap:anywhere}.comparisonTrack{height:16px;background:var(--track);min-width:0}.comparisonTrack i{display:block;height:100%;background:var(--blue)}.product1 .comparisonTrack i{background:var(--orange)}.comparisonScore>b{font-size:14px;text-align:right}.comparisonScore>b small{font-size:10px;color:var(--muted);font-weight:400}
+@media(max-width:720px){.comparePage .flowHeader h1{line-height:1.05}.compareNames{padding:16px;gap:10px}.compareNames>div{flex-direction:column;align-items:flex-start;gap:10px}.compareNames>div:last-child{align-items:flex-end}.compareNames h2{font-size:clamp(19px,5.6vw,28px);line-height:1.15}.compareNames>b{font-size:12px}.compareWinner{padding:16px;gap:12px}.compareWinner>svg{width:28px;height:28px}.comparisonCategory{padding:16px}.comparisonCategory>header{flex-direction:column;gap:8px}.categoryWinner{text-align:left}.comparisonScore{grid-template-columns:minmax(0,1fr) 58px;gap:6px 10px}.comparisonScoreLabel{grid-column:1/-1}.comparisonTrack{grid-column:1}.comparisonScore>b{grid-column:2}.compareResult .secondaryAction{max-width:100%}}

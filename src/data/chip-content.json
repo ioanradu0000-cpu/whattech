@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "visibility": {
+    "choice": true,
+    "budget": true,
+    "worst": true,
+    "deal": true,
+    "advice": true
+  },
+  "entries": []
+}

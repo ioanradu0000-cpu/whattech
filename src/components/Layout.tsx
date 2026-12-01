@@ -12,10 +12,10 @@ export function Layout() {
   },[location.pathname])
   function closeMenu(){setOpen(false)}
 
-  return <div className="appShell">
+  return <div className="appShell" data-tool={location.pathname.split('/').pop()}>
     <header className="siteHeader simpleHeader">
       <div className="headerInner">
-        <Link className="brand" to="/" aria-label="WhatTech home" onClick={closeMenu}><img src="/whattech-logo.png" alt="WhatTech"/></Link>
+        <Link className="brand" to="/" aria-label="WhatTech home" onClick={closeMenu}><img src="/whattech-logo-v2.png" alt="WhatTech" width="1551" height="1014"/></Link>
         <nav className={open?'siteNav open':'siteNav'} aria-label="Main navigation">
           <NavLink to="/tools" onClick={closeMenu}>Tools</NavLink>
           <NavLink to="/devices" onClick={closeMenu}>Devices</NavLink>
@@ -27,10 +27,11 @@ export function Layout() {
         <button type="button" className="navToggle" aria-label={open?'Close menu':'Open menu'} aria-expanded={open} onClick={()=>setOpen(value=>!value)}>{open?<X/>:<Menu/>}</button>
       </div>
     </header>
+    <p className="seasonalEdition">Christmas edition</p>
     <div className="routeStage" key={location.pathname}><Outlet/></div>
     <footer className="siteFooter">
       <div className="footerInner">
-        <Link className="brand footerBrand" to="/" aria-label="WhatTech home"><img src="/whattech-logo.png" alt="WhatTech"/></Link>
+        <Link className="brand footerBrand" to="/" aria-label="WhatTech home"><img src="/whattech-logo-v2.png" alt="WhatTech" width="1551" height="1014"/></Link>
         <p>A practical toolbox for decisions about your devices.</p>
         <div><b>Tools</b><Link to="/tools">All tools</Link><Link to="/tools/will-it-work">Compatibility</Link><Link to="/tools/fix-my-device">Troubleshooting</Link></div>
         <div><b>Explore</b><Link to="/devices">Device database</Link><Link to="/forum">Community forum</Link><Link to="/tools/compare">Compare</Link><Link to="/about">How it works</Link></div>

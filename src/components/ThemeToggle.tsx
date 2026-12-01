@@ -14,7 +14,7 @@ function savedTheme():Theme{
 function currentTheme():Theme{return document.documentElement.dataset.theme==='dark'?'dark':'light'}
 function applyTheme(theme:Theme){
   document.documentElement.dataset.theme=theme
-  document.querySelector<HTMLMetaElement>('meta[name="theme-color"]')?.setAttribute('content',theme==='dark'?'#0b1017':'#ff4b16')
+  document.querySelector<HTMLMetaElement>('meta[name="theme-color"]')?.setAttribute('content',theme==='dark'?'#2d312b':'#e9e3d5')
 }
 function subscribe(onChange:()=>void){
   const media=window.matchMedia('(prefers-color-scheme: dark)')

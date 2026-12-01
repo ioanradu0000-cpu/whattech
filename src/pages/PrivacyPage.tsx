@@ -1,0 +1,42 @@
+import { Seo } from '../components/Seo'
+
+export function PrivacyPage() {
+  return <main className="privacyPage wrap">
+    <Seo title="Privacy Policy" description="How WhatTech handles forum posts, device searches, browser storage, advertising and affiliate links, and how to contact us about your privacy."/>
+    <header className="toolHeading"><h1>Privacy policy</h1><p>Last updated: 1 December 2026</p></header>
+    <article className="privacyContent">
+      <section><h2>Who is responsible</h2><p>WhatTech (https://www.askwhattech.com) is operated by Radu Ioan, the controller responsible for the personal data described here. For privacy questions or requests, email <a href="mailto:itineracontact@gmail.com">itineracontact@gmail.com</a>.</p></section>
+      <section><h2>Information we handle and why</h2>
+        <ul>
+          <li><strong>Using the website:</strong> our hosting providers receive technical request information such as IP addresses, requested URLs and browser information to deliver the site, maintain security and diagnose errors.</li>
+          <li><strong>Community forum:</strong> when you submit a question or reply, we store your chosen display name, message, associated device, topic and timestamps. Posts also have activity counts. Your display name and contributions are public and may be indexed by search engines. You can use a nickname; do not post passwords, serial numbers, contact details or other sensitive information.</li>
+          <li><strong>Deleting contributions:</strong> your browser stores a private ownership token; the server stores a hash used to authorize deletion. Keep this browser data if you want to delete your posts yourself. If you lose it, contact us; we may need proportionate information to verify your request.</li>
+          <li><strong>Community Search:</strong> when you request online results, your selected device, issue and entered details are used to generate searches sent to Brave Search. Do not include personal or sensitive information. This feature lists external sources, rather than sending your question to an AI summarizer.</li>
+          <li><strong>Affiliate measurement:</strong> clicking a SmoothCut partner link can send WhatTech the partner name, placement and page path; we store these with a timestamp to count referrals. This click table does not store your IP address or a visitor identifier. Servers still receive technical request data. Affiliate URLs contain referral or campaign parameters.</li>
+          <li><strong>Contact:</strong> if you email us, we receive your email address and whatever information you include, so we can respond.</li>
+        </ul>
+        <p>Our grounds for providing requested services are performance of the service you request, where applicable, and our legitimate interests in operating a useful community and website. Security, troubleshooting, basic referral measurement and responding to enquiries rely on legitimate interests. Where required, optional advertising storage and personalized advertising require consent. We may also process information to meet legal obligations.</p>
+      </section>
+      <section><h2>Cookies, local storage and advertising</h2>
+        <p>WhatTech uses browser local storage for theme preferences, forum deletion tokens, locally saved catalogue changes or requests, editorial drafts and cached Community Search results. Local interaction history is limited to the latest 500 events. These local records are not automatically uploaded as an analytics history; the separate affiliate click request described above is sent to our backend.</p>
+        <p>We include Google AdSense advertising code. Google and other advertising vendors may use cookies, local storage, web beacons, IP addresses and other identifiers to deliver ads, measure performance, prevent fraud and, where permitted by your choices, personalize ads. Advertising cookies can allow Google and its partners to show ads based on visits to this and other websites.</p>
+        <p>Read <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from partner sites</a> and <a href="https://policies.google.com/privacy">Google’s privacy policy</a>. Manage personalized Google advertising in <a href="https://myadcenter.google.com/">My Ad Center</a>; participating third-party advertising choices are also available at <a href="https://www.aboutads.info/choices/">AdChoices</a>. These opt-outs do not necessarily stop all ads or essential fraud-prevention processing.</p>
+        <p>Where a consent message is displayed, use its controls to manage or withdraw optional advertising consent. You can also block or clear cookies and site storage in your browser. Clearing site storage removes local preferences and may remove your ability to delete forum contributions from that browser. This policy is a disclosure, not a substitute for a required consent mechanism.</p>
+      </section>
+      <section><h2>Providers and external links</h2>
+        <p>Our frontend is hosted on Vercel; Render hosts our backend and database services. Google provides advertising, Brave provides web search, and Gmail handles messages sent to our contact address. These providers process information needed for their services. See the privacy notices for <a href="https://vercel.com/legal/privacy-policy">Vercel</a>, <a href="https://render.com/privacy">Render</a>, <a href="https://search.brave.com/help/privacy-policy">Brave Search</a> and <a href="https://policies.google.com/privacy">Google</a>.</p>
+        <p>Links to Amazon, SmoothCut, Reddit and other websites take you to services governed by their own privacy policies. Affiliate partners may identify referrals and purchases using their own cookies or identifiers. WhatTech may earn a commission from qualifying referrals. Visiting a linked site sends it technical information such as your IP address; externally hosted media can also receive requests when loaded.</p>
+        <p>Providers may process information outside your country, including outside the European Economic Area. Where GDPR applies, international transfers must rely on an applicable adequacy decision or appropriate safeguards, such as standard contractual clauses. Contact us for information about safeguards relevant to your data.</p>
+      </section>
+      <section><h2>How long information stays</h2>
+        <p>Forum contributions and associated ownership hashes remain until deleted; there is no automatic expiry. Public copies in search engines or third-party archives may remain after removal from WhatTech. Affiliate click records currently have no automatic deletion schedule. We use them for referral reporting; contact us with questions or deletion requests concerning information that relates to you.</p>
+        <p>Community Search caches have a 24-hour validity period. Expired browser entries are removed when accessed; server entries may also be evicted earlier. Browser preferences, drafts and local records generally remain until cleared or overwritten. Hosting logs and backups follow the relevant provider’s retention arrangements. We retain correspondence as needed to handle your enquiry and related legal or security matters; this site does not apply an automatic expiry to email.</p>
+      </section>
+      <section><h2>Your privacy rights</h2>
+        <p>Depending on applicable law, you may request access, correction, erasure, restriction or portability of your personal data, and object to processing based on legitimate interests. Where processing relies on consent, you can withdraw it without affecting earlier lawful processing. These rights have legal conditions and exceptions.</p>
+        <p>Email <a href="mailto:itineracontact@gmail.com">itineracontact@gmail.com</a> with your request. Please provide enough information to locate the relevant content, without sending unnecessary identity documents. You may complain to your local data protection authority; in Romania this is <a href="https://www.dataprotection.ro/">ANSPDCP</a>.</p>
+      </section>
+      <section><h2>Children and changes to this policy</h2><p>WhatTech is a general-audience technology site, not a service directed at children. If you believe a child has provided personal information that should be removed, contact us. We will update this page when our practices change and show the revision date above.</p></section>
+    </article>
+  </main>
+}

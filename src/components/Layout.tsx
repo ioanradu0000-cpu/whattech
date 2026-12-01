@@ -36,7 +36,7 @@ export function Layout() {
         <div><b>Tools</b><Link to="/tools">All tools</Link><Link to="/tools/will-it-work">Compatibility</Link><Link to="/tools/fix-my-device">Troubleshooting</Link></div>
         <div><b>Explore</b><Link to="/devices">Device database</Link><Link to="/forum">Community forum</Link><Link to="/tools/compare">Compare</Link><Link to="/about">How it works</Link></div>
       </div>
-      <div className="footerBottom"><span>© {new Date().getFullYear()} WhatTech</span><span>As an Amazon Associate I earn from qualifying purchases.</span><span>Verified data. Clear uncertainty. Useful decisions.</span></div>
+      <div className="footerBottom"><span>© {new Date().getFullYear()} WhatTech</span><Link to="/privacy">Privacy policy</Link><span>As an Amazon Associate I earn from qualifying purchases.</span><span>Verified data. Clear uncertainty. Useful decisions.</span></div>
     </footer>
   </div>
 }

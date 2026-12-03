@@ -2,6 +2,7 @@ import { Menu, X } from 'lucide-react'
 import { useEffect, useState } from 'react'
 import { Link, NavLink, Outlet, useLocation } from 'react-router-dom'
 import { ThemeToggle } from './ThemeToggle'
+import { SponsoredDeal } from './SponsoredDeal'
 
 export function Layout() {
   const [open,setOpen]=useState(false)
@@ -19,6 +20,7 @@ export function Layout() {
         <nav className={open?'siteNav open':'siteNav'} aria-label="Main navigation">
           <NavLink to="/tools" onClick={closeMenu}>Tools</NavLink>
           <NavLink to="/devices" onClick={closeMenu}>Devices</NavLink>
+          <NavLink to="/deals" onClick={closeMenu}>Deals</NavLink>
           <NavLink to="/tools/compare" onClick={closeMenu}>Compare</NavLink>
           <NavLink to="/forum" onClick={closeMenu}>Forum</NavLink>
           <NavLink to="/about" onClick={closeMenu}>About</NavLink>
@@ -28,7 +30,7 @@ export function Layout() {
       </div>
     </header>
     <p className="seasonalEdition">Christmas edition</p>
-    <div className="routeStage" key={location.pathname}><Outlet/></div>
+    <div className="routeStage" key={location.pathname}><Outlet/>{location.pathname.startsWith('/tools/') ? <SponsoredDeal placement={location.pathname} compact/> : null}</div>
     <footer className="siteFooter">
       <div className="footerInner">
         <Link className="brand footerBrand" to="/" aria-label="WhatTech home"><img src="/whattech-logo-v2.png" alt="WhatTech" width="1551" height="1014"/></Link>

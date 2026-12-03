@@ -11,6 +11,7 @@
     "build": "tsc -b && vite build && vite build --ssr src/entry-server.tsx --outDir dist-ssr && node scripts/prerender.mjs",
     "lint": "eslint .",
     "verify:prerender": "node scripts/verify-prerender.mjs",
+    "test:deals": "node --test tests/dealCampaign.test.mjs && playwright test --config playwright.deals.config.ts",
     "preview": "vite preview"
   },
   "dependencies": {

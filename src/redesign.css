@@ -333,3 +333,68 @@ html[data-theme=dark] .directoryGrid .directoryTool:hover {background:var(--tile
 .privacyContent ul { padding-left: 24px; }
 .privacyContent li + li { margin-top: 12px; }
 .privacyContent a, .footerBottom a { text-decoration: underline; text-underline-offset: 3px; }
+
+/* Deals extend the existing cream/sage editorial system; paid space stays distinct. */
+.dealsPage {max-width:1120px;margin:auto;padding:36px 24px 64px;overflow-wrap:anywhere}
+.dealsIntro {display:flex;align-items:center;justify-content:space-between;gap:24px;padding:24px 32px;background-color:var(--sage);background-image:var(--halftone-pattern);background-size:12px 12px;border:1px solid var(--line)}
+.dealsIntro h1 {font-size:clamp(30px,4vw,48px);line-height:1.08;max-width:16ch;margin:0 0 16px}
+.dealsIntro p {max-width:46ch;margin:0;line-height:1.6}
+.dealsChip {width:160px;height:160px;object-fit:contain;flex-shrink:0}
+.dealsSponsored,.dealsPicks {margin-top:36px}
+.dealsSectionHead {display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.dealsPage h2 {font-size:26px;margin:0 0 12px;line-height:1.25}
+.dealsPage p {line-height:1.65}
+.sponsorEnquiry,.dealsCatalogue {color:var(--blue);text-decoration:underline;text-underline-offset:3px;font-size:14px;font-weight:700}
+.dealsDisclosure {color:var(--muted);max-width:70ch;margin:0 0 16px}
+.dealsNoSponsor {padding:20px 24px;border:1px dashed var(--line);margin:0;background:var(--surface)}
+.dealsSlot>.sponsoredDeal~.dealsNoSponsor {display:none}
+.dealsPicks {border-top:2px solid var(--line);padding-top:28px}
+.dealsEditorialEmpty {color:var(--muted)}
+.dealBuyingGuide {margin-top:24px}
+.dealBuyingGuide h3 {font-size:20px;margin-bottom:16px}
+.dealGuideLinks {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-bottom:20px}
+.dealGuideLinks>a {display:grid;align-content:start;gap:8px;padding:16px 0;border-top:3px solid var(--blue);color:var(--ink)}
+.dealGuideLinks>a:hover strong {text-decoration:underline}
+.dealGuideLinks span {font-size:14px;line-height:1.6;color:var(--muted)}
+.sponsoredDeal {min-width:0;background:var(--surface);border:1px solid var(--line);overflow-wrap:anywhere}
+.sponsorDisclosure {display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;background:var(--caption);color:var(--caption-ink);padding:12px 20px;border-bottom:3px solid var(--gold);font-size:13px;line-height:1.5}
+.sponsorDisclosure strong {color:var(--gold)}
+.sponsorBody {display:grid;grid-template-columns:160px minmax(0,1fr) auto;align-items:center;gap:24px;padding:24px}
+.sponsorProductImage {width:100%;height:140px;object-fit:contain;min-width:0}
+.sponsorProduct {min-width:0}
+.sponsorProduct h3 {font-size:24px;line-height:1.25;margin:0 0 12px}
+.sponsorPrice {display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;font-size:24px;font-weight:800;margin:0 0 8px}
+.sponsorPrice small,.sponsorPrice del,.sponsorPrice span {font-size:13px;font-weight:500}
+.sponsorPrice del {color:var(--muted)}
+.sponsorEnd,.sponsorCaution,.sponsorVerification {font-size:13px;line-height:1.6;margin:6px 0}
+.sponsorCaution {color:var(--muted)}
+.sponsorVerification {color:var(--blue);text-decoration:underline}
+.sponsorCta {display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--caption);color:var(--caption-ink);padding:12px 18px;font-size:14px;font-weight:700;min-height:44px}
+.sponsorCta:hover {text-decoration:underline;text-underline-offset:3px}
+.sponsorIndependence {border-top:1px solid var(--line);padding:12px 20px;margin:0;font-size:12px;line-height:1.6;color:var(--muted)}
+.sponsoredDealCompact {width:calc(100% - 48px);max-width:1072px;margin:0 auto 36px}
+.sponsoredDealCompact .sponsorBody {grid-template-columns:96px minmax(0,1fr) auto;padding:16px 20px;gap:20px}
+.sponsoredDealCompact .sponsorProductImage {height:88px}
+.sponsoredDealCompact .sponsorProduct h3 {font-size:20px;margin-bottom:8px}
+@media(max-width:1000px) and (min-width:721px){.siteNav{gap:18px}.siteNav>a{font-size:16px}}
+@media(max-width:720px){
+  .dealsPage{padding:24px 16px 40px}
+  .dealsIntro{padding:20px;gap:12px;align-items:flex-start}
+  .dealsIntro h1{font-size:29px;margin-bottom:12px}
+  .dealsIntro p{font-size:14px}
+  .dealsChip{width:80px;height:105px}
+  .dealsSponsored,.dealsPicks{margin-top:28px}
+  .dealsPage h2{font-size:23px}
+  .dealsSectionHead{gap:0;margin-bottom:12px}
+  .sponsorEnquiry{font-size:13px}
+  .dealsNoSponsor{padding:18px}
+  .dealGuideLinks{grid-template-columns:1fr;gap:0}
+  .dealGuideLinks>a{padding:14px 0;gap:5px}
+  .sponsorBody,.sponsoredDealCompact .sponsorBody{grid-template-columns:80px minmax(0,1fr);padding:16px;gap:14px}
+  .sponsorProductImage,.sponsoredDealCompact .sponsorProductImage{height:100px;align-self:start}
+  .sponsorProduct h3,.sponsoredDealCompact .sponsorProduct h3{font-size:20px}
+  .sponsorPrice{font-size:22px}
+  .sponsorCta{grid-column:1/-1}
+  .sponsorDisclosure,.sponsorIndependence{padding:12px 16px}
+  .sponsoredDealCompact{width:calc(100% - 32px);margin-bottom:28px}
+}

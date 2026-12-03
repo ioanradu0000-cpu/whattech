@@ -18,6 +18,7 @@ export const PUBLIC_ROUTES = [
   '/forum',
   '/about',
   '/privacy',
+  '/deals',
 ] as const
 
 export function brandSlug(brand: string) {

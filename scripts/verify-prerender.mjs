@@ -46,6 +46,10 @@ for (const url of urls) {
   if (url.origin !== expectedOrigin) throw new Error(`Unexpected sitemap origin: ${url.href}`)
   const html = await readFile(pagePath(url.pathname), 'utf8')
   verifyAdSense(html, url.pathname)
+  if (html.includes('data-sponsored-campaign=')) throw new Error(`Paid campaigns must not be baked into static HTML: ${url.pathname}`)
+  if (url.pathname === '/deals' && (!html.includes('Sponsored Deal') || !html.includes('WhatTech Picks') || !html.includes('Check compatibility'))) {
+    throw new Error('The Deals page must contain meaningful independent content before JavaScript runs.')
+  }
   const title = requirePattern(html, /<title>([^<]+)<\/title>/, `Missing title for ${url.pathname}`)
   const description = requirePattern(html, /<meta name="description" content="([^"]+)" \/>/, `Missing description for ${url.pathname}`)
   const canonical = requirePattern(html, /<link rel="canonical" href="([^"]+)" \/>/, `Missing canonical for ${url.pathname}`)
